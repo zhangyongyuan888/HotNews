@@ -68,55 +68,7 @@ platforms:
   api_url: ""
   sources:
 
-      # ===== 国际通讯社与综合时政（一手全球视野） =====
-    - id: "bbc-world"
-      name: "BBC 国际新闻"
-      url: "https://feeds.bbci.co.uk/news/world/rss.xml"
-      max_age_days: 2
-
-    - id: "guardian-world"
-      name: "卫报国际 (The Guardian)"
-      url: "https://www.theguardian.com/world/rss"
-      max_age_days: 2
-
-    - id: "nyt-world"
-      name: "纽约时报国际 (NYT World)"
-      url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
-      max_age_days: 2
-
-    - id: "aljazeera-all"
-      name: "半岛电视台 (Al Jazeera)"
-      url: "https://www.aljazeera.com/xml/rss/all.xml"
-      max_age_days: 2
-
-    # ===== 华语独立视角（港台与海外中文） =====
-    - id: "rfi-cn"
-      name: "法广中文 (RFI)"
-      url: "https://www.rfi.fr/cn/rss"
-      max_age_days: 2
-
-    - id: "dw-cn"
-      name: "德国之声中文 (DW)"
-      url: "https://rss.dw.com/xml/rss-chi-all"
-      max_age_days: 2
-
-    - id: "cna-tw"
-      name: "中央社国际/两岸"
-      url: "https://feeds.feedburner.com/rsscna/intworld"
-      max_age_days: 2
-
-    # ===== 深度政经与商业分析 =====
-    - id: "economist-asia"
-      name: "经济学人·亚洲"
-      url: "https://www.economist.com/asia/rss.xml"
-      max_age_days: 3
-
-    - id: "cnbc-world"
-      name: "CNBC 全球财经"
-      url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362"
-      max_age_days: 2
-
-
+   
     # ==========================================
     # 一、综合新闻：国内、国际重要事件
     # ==========================================
@@ -282,6 +234,59 @@ rss:
       url: "https://www.bing.com/news/search?q=startup+SaaS+indie+hacker+startup+funding+new+products&format=rss&setlang=en-US&cc=US"
       enabled: true
       max_age_days: 2
+
+         # ===== 国际通讯社与综合时政（一手全球视野） =====
+    - id: "bbc-world"
+      name: "BBC 国际新闻"
+      url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+      max_age_days: 2
+
+    - id: "guardian-world"
+      name: "卫报国际 (The Guardian)"
+      url: "https://www.theguardian.com/world/rss"
+      max_age_days: 2
+
+    - id: "nyt-world"
+      name: "纽约时报国际 (NYT World)"
+      url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+      max_age_days: 2
+
+    - id: "aljazeera-all"
+      name: "半岛电视台 (Al Jazeera)"
+      url: "https://www.aljazeera.com/xml/rss/all.xml"
+      max_age_days: 2
+
+    # ===== 华语独立视角（港台与海外中文） =====
+    - id: "rfi-cn"
+      name: "法广中文 (RFI)"
+      url: "https://www.rfi.fr/cn/rss"
+      max_age_days: 2
+
+    - id: "dw-cn"
+      name: "德国之声中文 (DW)"
+      url: "https://rss.dw.com/xml/rss-chi-all"
+      max_age_days: 2
+
+    - id: "cna-tw"
+      name: "中央社国际/两岸"
+      url: "https://feeds.feedburner.com/rsscna/intworld"
+      max_age_days: 2
+
+    # ===== 深度政经与商业分析 =====
+    - id: "economist-asia"
+      name: "经济学人·亚洲"
+      url: "https://www.economist.com/asia/rss.xml"
+      max_age_days: 3
+
+    - id: "cnbc-world"
+      name: "CNBC 全球财经"
+      url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362"
+      max_age_days: 2
+
+      
+
+
+
 
     # 自定义源示例
     # - id: "custom-feed"
