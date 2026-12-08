@@ -68,6 +68,55 @@ platforms:
   api_url: ""
   sources:
 
+      # ===== 国际通讯社与综合时政（一手全球视野） =====
+    - id: "bbc-world"
+      name: "BBC 国际新闻"
+      url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+      max_age_days: 2
+
+    - id: "guardian-world"
+      name: "卫报国际 (The Guardian)"
+      url: "https://www.theguardian.com/world/rss"
+      max_age_days: 2
+
+    - id: "nyt-world"
+      name: "纽约时报国际 (NYT World)"
+      url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+      max_age_days: 2
+
+    - id: "aljazeera-all"
+      name: "半岛电视台 (Al Jazeera)"
+      url: "https://www.aljazeera.com/xml/rss/all.xml"
+      max_age_days: 2
+
+    # ===== 华语独立视角（港台与海外中文） =====
+    - id: "rfi-cn"
+      name: "法广中文 (RFI)"
+      url: "https://www.rfi.fr/cn/rss"
+      max_age_days: 2
+
+    - id: "dw-cn"
+      name: "德国之声中文 (DW)"
+      url: "https://rss.dw.com/xml/rss-chi-all"
+      max_age_days: 2
+
+    - id: "cna-tw"
+      name: "中央社国际/两岸"
+      url: "https://feeds.feedburner.com/rsscna/intworld"
+      max_age_days: 2
+
+    # ===== 深度政经与商业分析 =====
+    - id: "economist-asia"
+      name: "经济学人·亚洲"
+      url: "https://www.economist.com/asia/rss.xml"
+      max_age_days: 3
+
+    - id: "cnbc-world"
+      name: "CNBC 全球财经"
+      url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362"
+      max_age_days: 2
+
+
     # ==========================================
     # 一、综合新闻：国内、国际重要事件
     # ==========================================
@@ -328,7 +377,7 @@ display:
   # 推送区域开关（需配合上方 region_order 使用）
   regions:
     hotlist: true                     # 热榜区域：关键词匹配 / AI 智能筛选（true=显示, false=隐藏）
-    new_items: false                  # 新增热点区域：含热榜新增 + RSS 新增（true=显示, false=隐藏）
+    new_items: true                  # 新增热点区域：含热榜新增 + RSS 新增（true=显示, false=隐藏）
                                       # 注：热点词汇统计中的新增标记🆕不受此配置影响
 
     rss: true                         # RSS 订阅区域（true=显示并分析, false=隐藏并跳过分析）
@@ -518,7 +567,7 @@ ai_analysis:
   max_news_for_analysis: 100        # 参与分析的新闻数量上限（控制 token 成本的关键项）
                                     # 热榜优先占用配额，RSS 用剩余配额，独立展示区不受此限制
 
-  include_rss: false                # 是否包含 RSS 内容进行分析（true=包含, false=不包含）
+  include_rss: true                # 是否包含 RSS 内容进行分析（true=包含, false=不包含）
   include_standalone: true          # 是否纳入独立展示区数据（true=纳入, false=不纳入）
 
   include_rank_timeline: true       # 排名时间线详细程度
