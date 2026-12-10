@@ -90,11 +90,11 @@ platforms:
     - id: "weibo"
       name: "微博"
 
-    - id: "douyin"
-      name: "抖音"
+    #- id: "douyin"
+    #  name: "抖音"
 
-    - id: "bilibili-hot-search"
-      name: "B站热搜"
+    #- id: "bilibili-hot-search"
+    #  name: "B站热搜"
 
     - id: "zhihu"
       name: "知乎"
